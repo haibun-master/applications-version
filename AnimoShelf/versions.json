@@ -1,12 +1,12 @@
 {
   "android": {
-    "version": "1.2.10",
-    "downloadUrl": "https://github.com/haibun-master/applications-version/releases/download/AnimoShelf-v1.2.10/Animo-Shelf-Android-1.2.10.apk",
-    "sha256": "c9f2e6829174f844142d82e20c03ec2a0464f71b8c8dbe92530d8574aba5ac92"
+    "version": "1.2.11",
+    "downloadUrl": "https://github.com/haibun-master/applications-version/releases/download/AnimoShelf-v1.2.11/Animo-Shelf-Android-1.2.11.apk",
+    "sha256": "17caca1d51b04532c706861c98f1984c46ca5289fad2b5c83f252326e802f19f"
   },
   "windows": {
-    "version": "1.2.10",
-    "downloadUrl": "https://github.com/haibun-master/applications-version/releases/download/AnimoShelf-v1.2.10/Animo-Shelf-Windows-1.2.10-x64.msi",
-    "sha256": "8a566f03d607dce5c9a40e8bec841aab80f70e8d150a8d684bacccafb052ffee"
+    "version": "1.2.11",
+    "downloadUrl": "https://github.com/haibun-master/applications-version/releases/download/AnimoShelf-v1.2.11/Animo-Shelf-Windows-1.2.11-x64.msi",
+    "sha256": "81f513076095db4be7b984cc2138d0344fe98c22a9edaab2e894475d1c70d641"
   }
 }
